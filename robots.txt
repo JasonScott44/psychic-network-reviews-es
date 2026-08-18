@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://es.psychic-network-reviews.net/sitemap.xml
